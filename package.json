@@ -1,0 +1,17 @@
+{
+  "name": "hit-taixiu-api",
+  "version": "1.0.0",
+  "description": "API Server for TaiXiu from Hit platform",
+  "main": "hit.js",
+  "private": true,
+  "scripts": {
+    "start": "node hit.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
